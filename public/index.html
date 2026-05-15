@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carisma Auto — Luxury Cars, Delivered with Excellence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+  <!-- Deployment badge (shows VM / GKE / Cloud Run) -->
+  <div id="deployment-badge" class="deploy-badge"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark">⚡</span>
+        <span class="brand-text">CARISMA <span class="brand-accent">AUTO</span></span>
+      </div>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Menu">☰</button>
+        <div class="nav-overlay" id="nav-overlay"></div>
+        <nav class="nav" id="nav">
+        <a href="#inventory">Inventory</a>
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#quote" class="btn btn-primary btn-sm">Get Quote</a>
+        </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">NATIONWIDE LUXURY CAR BROKER</p>
+        <h1>Luxury Cars,<br/><span class="gradient-text">Delivered with Excellence.</span></h1>
+        <p class="lede">We handle everything from finding your dream car to securing the best deal — hassle-free, stress-free, delivered to your driveway.</p>
+        <div class="hero-cta">
+          <a href="#quote" class="btn btn-primary">Get Your Quote Today</a>
+          <a href="#inventory" class="btn btn-ghost">Browse Inventory ↓</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>500+</strong><span>Cars Delivered</span></div>
+          <div><strong>$8M+</strong><span>Customer Savings</span></div>
+          <div><strong>4.9★</strong><span>Avg Rating</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section section-light">
+    <div class="container">
+      <h2 class="section-title">What We Do</h2>
+      <p class="section-sub">Three ways we get you behind the wheel of something incredible.</p>
+      <div class="cards-3">
+        <div class="card">
+          <div class="card-icon">🔑</div>
+          <h3>Luxury Car Leasing</h3>
+          <p>Premium vehicles with flexible lease terms built around your lifestyle. We negotiate the rates and handle the paperwork.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">💰</div>
+          <h3>Vehicle Purchases</h3>
+          <p>Expert negotiation to get you the best price on your dream car. Customers typically save thousands compared to dealership pricing.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🔄</div>
+          <h3>Trade-In Assistance</h3>
+          <p>Maximize the value of your current vehicle. We work the trade-in side so you walk away with top dollar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inventory -->
+  <section id="inventory" class="section">
+    <div class="container">
+      <h2 class="section-title">Available Now</h2>
+      <p class="section-sub">A curated selection of luxury vehicles, lease-ready.</p>
+      <div id="car-grid" class="car-grid">
+        <div class="loading">Loading inventory...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why" class="section section-dark">
+    <div class="container">
+      <h2 class="section-title light">Why Choose Carisma</h2>
+      <div class="why-grid">
+        <div class="why-item">
+          <h3>Expert Negotiators</h3>
+          <p>We know what cars should actually cost. You get the best deal on premium vehicles, every time.</p>
+        </div>
+        <div class="why-item">
+          <h3>Nationwide Delivery</h3>
+          <p>Your car arrives at your driveway. No dealership visits, no waiting around, no pressure.</p>
+        </div>
+        <div class="why-item">
+          <h3>Transparent Pricing</h3>
+          <p>No hidden fees, no surprise add-ons. What we quote is what you pay.</p>
+        </div>
+        <div class="why-item">
+          <h3>White-Glove Service</h3>
+          <p>From first call to keys in hand, we handle every detail so you don't have to.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section section-light">
+    <div class="container">
+      <h2 class="section-title">What Clients Say</h2>
+      <div class="testimonials">
+        <div class="testimonial">
+          <div class="quote-mark">"</div>
+          <p>Neil made the entire process incredibly smooth. I was looking for a BMW X5 and he found me an amazing deal — saved me over $8,000 compared to the dealership quote.</p>
+          <span class="author">— Michael Chen</span>
+        </div>
+        <div class="testimonial">
+          <div class="quote-mark">"</div>
+          <p>Best car buying experience I've ever had. Neil was responsive, professional, and got me into my dream Mercedes GLE at a price I didn't think was possible.</p>
+          <span class="author">— Sarah Rodriguez</span>
+        </div>
+        <div class="testimonial">
+          <div class="quote-mark">"</div>
+          <p>Skeptical at first, but Neil proved me wrong. Walked me through financing, delivered my Audi Q7 right to my driveway. Saved time, money, and headaches.</p>
+          <span class="author">— James Patterson</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote Form -->
+  <section id="quote" class="section section-cta">
+    <div class="container">
+      <div class="quote-box">
+        <h2>Request a Quote</h2>
+        <p>Tell us what you're looking for. We'll do the rest.</p>
+        <form id="quote-form">
+          <div class="form-row">
+            <label>First Name
+              <input type="text" name="firstName" required />
+            </label>
+            <label>Email *
+              <input type="email" name="email" required />
+            </label>
+          </div>
+          <label>Subject *
+            <input type="text" name="subject" placeholder="e.g. 2025 BMW X5 lease" required />
+          </label>
+          <label>Message
+            <textarea name="message" rows="4" placeholder="Tell us about your dream car..."></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary btn-lg">Submit Request</button>
+          <p id="form-status" class="form-status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand brand-footer">
+          <span class="brand-mark">⚡</span>
+          <span class="brand-text">CARISMA <span class="brand-accent">AUTO</span></span>
+        </div>
+        <p class="footer-tag">© 2026 Carisma Auto. Luxury, delivered.</p>
+      </div>
+      <div class="footer-contact">
+        <p>neil@carismadeals.com</p>
+        <p>732-429-9064</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
